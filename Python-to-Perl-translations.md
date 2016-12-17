@@ -17,7 +17,7 @@ is roughly:
 
 ## debuggers, debugging, interactive shell
 
-import pdb; pdb.set_trace()
+    import pdb; pdb.set_trace()
 
 is roughly:
 
